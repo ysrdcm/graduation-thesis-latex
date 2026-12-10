@@ -1,0 +1,24 @@
+\chapter{绪论}
+\label{chap:intro}
+
+\section{研究背景与意义}
+本节说明研究问题、工程应用背景及研究意义。引用正文中的研究成果时，可使用上标引文命令\cite{luenberger1966}。
+
+\section{国内外研究现状}
+\subsection{状态观测器}
+本节综述观测器设计与速度跟踪的研究现状，并说明本文所研究的问题\cite{astrom2008}。
+
+\subsubsection{速度反馈}
+速度反馈的组织形式如图\ref{fig:diagram}所示。其中，设定值与反馈量的误差由控制器用于更新控制输入。
+
+\begin{figure}[htbp]
+  \centering
+  \fbox{\parbox{.76\linewidth}{\centering
+    速度给定 \(\longrightarrow\) 控制器 \(\longrightarrow\) 电机\\
+    电机输出 \(\longrightarrow\) 状态观测器 \(\longrightarrow\) 速度反馈}}
+  \caption{电机速度控制系统结构示意图}
+  \label{fig:diagram}
+\end{figure}
+
+\section{主要研究内容}
+本文示例依次展示研究背景、系统建模、结论及后置部分。

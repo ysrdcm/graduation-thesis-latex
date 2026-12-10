@@ -1,0 +1,30 @@
+\chapter{电机速度控制系统建模}
+
+\section{状态空间模型}
+系统的状态方程和输出方程如式\eqref{eq:state}所示。
+\begin{equation}
+  \begin{aligned}
+    \dot{x} &= Ax+Bu,\\
+    y &= Cx .
+  \end{aligned}
+  \label{eq:state}
+\end{equation}
+式中各符号的含义见表\ref{tab:notation}。
+
+\begin{table}[htbp]
+  \centering
+  \caption{主要变量及其含义}
+  \label{tab:notation}
+  \begin{tabular}{cl}
+    \toprule
+    符号 & 含义 \\
+    \midrule
+    \(x\) & 系统状态 \\
+    \(u\) & 控制输入 \\
+    \(y\) & 测量输出 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{本章小结}
+本章给出了状态空间模型，并说明了模型变量的含义。

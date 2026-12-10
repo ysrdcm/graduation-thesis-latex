@@ -1,0 +1,53 @@
+% !TeX program = xelatex
+% !BIB program = biber
+\documentclass{ysuthesis}
+
+% 以下字段均为示例。副导师字段可留空。
+\YSUSetup{
+  title={基于状态观测器的电机速度控制研究},
+  title-en={Motor Speed Control Based on a State Observer},
+  author={张晓明},
+  author-en={Zhang Xiaoming},
+  supervisor={李刚 教授},
+  supervisor-en={Professor Li Gang},
+  co-supervisor={王明 高级工程师},
+  co-supervisor-en={Senior Engineer Wang Ming},
+  thesis-type={应用研究},
+  classification={TM921},
+  udc={621.3},
+  confidentiality={公开},
+  cover-date={2028年6月},
+  defense-date={2028年6月},
+  submission-date-en={June, 2028},
+  keywords={电机控制；状态观测器；速度跟踪},
+  keywords-en={motor control; state observer; speed tracking},
+}
+\addbibresource{reference/main.bib}
+
+\begin{document}
+\MakeCover
+\MakeTitle
+\MakeOriginality
+
+\frontmatter
+\input{chapters/abstract}
+\MakeTOC
+% 如需物理量名称及符号表，请取消下一行注释。
+% \input{misc/0_symbols}
+
+\mainmatter
+\input{chapters/chapter1}
+\input{chapters/chapter2}
+\input{misc/1_conclusion}
+\input{misc/2_reference}
+% 如有附录，请取消下一行注释并填写。
+% \input{misc/3_appendices}
+\input{misc/4_pub}
+% 如需索引，请启用下方示例。中文在前，英文在后。
+% \begin{thesisindex}
+%   \item 绪论\hfill\pageref{chap:intro}
+%   \item Introduction\hfill\pageref{chap:intro}
+% \end{thesisindex}
+\input{misc/acknowledgements}
+\end{document}
+
